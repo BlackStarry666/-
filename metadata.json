@@ -1,0 +1,7 @@
+{
+  "name": "Ancient Mirror Chronicles",
+  "description": "Experience the reflections of history through simulated Bronze, Silver, and Gold mirrors. Includes an AI-powered 'Gaze of the Oracle' to reveal your ancient soul.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
